@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   <meta charset="UTF-8">
+   <meta name="viewport"  content="width=device-width, intial-scale=1.0">
+   <title>expense tracker</title>
+   <link rel="stylesheet" href="style.css"> 
+  </head>
+<body>
+<div class="container">
+    <h2>Expense tracker</h2>
+    <input type="text" id="expense-name" placeholder="Expense name">
+    <input type="amount" id="expense-amount" placeholder="Amount">
+    <button onclick="addexpense()">Add Expense</button>
+    <h3>Total:₦<span  id="total">0</span></h3>
+    <ul id="expenselist"></ul>
+</div>
+  <script>src="script.js"</script>
+</body>
+</html>
